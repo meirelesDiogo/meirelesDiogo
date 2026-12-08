@@ -16,7 +16,7 @@
 
 🎓 Formado no **Curso Técnico em Informática para Internet**.
 
-🟢 Foco em **desenvolvimento Back-end**, trabalhando com **Node.js**, **Prisma** e **Next.js** para construir APIs e aplicações robustas e escaláveis.
+🟢 Foco em **desenvolvimento Back-end**, trabalhando com **Node.js**  e **Prisma**  para construir APIs e aplicações robustas e escaláveis.
 
 🎯 Objetivo: cursar **Análise e Desenvolvimento de Sistemas**.
 
