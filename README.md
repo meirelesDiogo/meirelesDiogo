@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B5,100:00D9FF&height=200&section=header&text=Diogo%20Meireles&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20Back-end&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=500&lines=Node.js+%2B+Prisma+%2B+Next.js;Construindo+APIs+robustas;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=500&lines=Node.js+%2B+Prisma;Construindo+APIs+robustas;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
 
 </div>
 
@@ -18,7 +18,7 @@
 
 🟢 Foco em **desenvolvimento Back-end**, trabalhando com **Node.js**  e **Prisma**  para construir APIs e aplicações robustas e escaláveis.
 
-🎯 Objetivo: cursar **Análise e Desenvolvimento de Sistemas**.
+🎯 Objetivo: cursar **Engenharia de Software**.
 
 </td>
 </tr>
@@ -30,7 +30,7 @@
 
 ### 🚀 Stack Principal
 
-<img src="https://skillicons.dev/icons?i=nodejs,nextjs,prisma,postgres,ts,js,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,ts,js,mysql&theme=dark" />
 
 </div>
 
@@ -48,7 +48,6 @@
 
 ### 🟢 Back-end
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" /><br>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" /><br>
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" /><br>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><br>
